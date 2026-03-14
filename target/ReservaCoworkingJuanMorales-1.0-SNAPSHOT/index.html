@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Configuración de caracteres para permitir acentos y caracteres especiales -->
+        <meta charset="UTF-8">
+
+        <!-- Título que aparecerá en la pestaña del navegador -->
+        <title>Reservas Coworking</title>
+    </head>
+
+    <body>
+
+        <!-- Título principal del formulario de reservas -->
+        <h2>Reserva de Espacios</h2>
+
+        <!-- 
+            Formulario que envía los datos al servlet "ReservaServerlet"
+            method="post" se usa para enviar datos al servidor de forma segura
+            y permitir que el servlet los procese y los guarde en la base de datos
+        -->
+        <form action="ReservaServerlet" method="post">
+
+            <!-- Campo para ingresar el nombre del usuario que realiza la reserva -->
+            Nombre:
+            <input type="text" name="nombre"><br><br>
+
+            <!-- Campo para seleccionar la fecha de la reserva -->
+            Fecha:
+            <input type="date" name="fecha"><br><br>
+
+            <!-- 
+                Lista desplegable para seleccionar el tipo de espacio de coworking
+                que el usuario desea reservar
+            -->
+            Espacio:
+            <select name="espacio">
+                <option value="Escritorio">Escritorio</option>
+                <option value="Sala de reuniones">Sala de reuniones</option>
+                <option value="Oficina privada">Oficina privada</option>
+            </select>
+
+            <br><br>
+
+            <!-- Campo numérico para indicar la duración de la reserva en horas -->
+            Duración (horas):
+            <input type="number" name="duracion">
+
+            <br><br>
+
+            <!-- Botón que envía el formulario al servlet para registrar la reserva -->
+            <input type="submit" value="Reservar">
+
+        </form>
+
+        <br>
+
+        <!-- 
+            Enlace que redirige al servlet encargado de consultar las reservas
+            registradas en la base de datos y mostrarlas en la página reservas.jsp
+        -->
+        <a href="ListaReservasServerlet">Ver reservas</a>
+
+    </body>
+</html>

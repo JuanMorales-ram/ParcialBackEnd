@@ -1,0 +1,7 @@
+com\mycompany\reservacoworkingjuanmorales\resources\JakartaEE11Resource.class
+com\mycompany\reservacoworkingjuanmorales\JakartaRestConfiguration.class
+com\coworking\modelo\Reserva.class
+com\coworking\serverlets\EliminarReservaServerlet.class
+com\coworking\serverlets\ListaReservasServerlet.class
+com\coworking\util\ConexionDB.class
+com\coworking\serverlets\ReservaServerlet.class
